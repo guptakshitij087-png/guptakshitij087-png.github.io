@@ -1,31 +1,23 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Mobile Connection</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-body{
-font-family: Arial;
-text-align:center;
-padding-top:100px;
-background:#f4f8fb;
-}
-button{
-padding:15px 25px;
-font-size:18px;
-background:#0d6efd;
-color:white;
-border:none;
-border-radius:8px;
-}
-</style>
+<title>Gupta Medical Store</title>
 </head>
 
-<body>
+<body style="font-family:Arial;text-align:center">
 
-<h2>✔ Connected to Gupta Medical</h2>
+<h1>Gupta Medical Store</h1>
+<h2>Smart AI Billing System</h2>
 
-<button>Start Camera Scan</button>
+<button onclick="startScan()">Start Camera Scan</button>
+
+<p id="msg"></p>
+
+<script>
+function startScan(){
+document.getElementById("msg").innerHTML = "Camera Scan Started (Demo)";
+}
+</script>
 
 </body>
 </html>
